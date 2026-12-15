@@ -1,11 +1,13 @@
-# Okedeh App, Etalase Katalog
+# Etalase Satu Berkas Okedeh App
 
-Etalase katalog Okedeh App, Toko Online ATK dan Sarpras Sekolah. Semua barang disediakan, dikirim, dan ditagih platform sendiri, bukan penjual pihak ketiga.
+Hasil `buat-etalase.py` per 2026-12-15: 53 produk tayang, satu berkas
+`index.html` 943,477 byte. CSS sama persis dengan `static/style.css` aplikasi,
+sprite ikon sama dengan `templates.py`, foto WebP 560px disimpan sekali per produk
+dan dipakai kartu serta modal. Pencarian sinonim, filter kategori, daftar belanja
+localStorage, salin ringkasan permintaan, dan bisa dibuka offline sesudah termuat penuh.
 
-Situs etalase: https://envystilllearning.github.io/okedeh-app/
+Harga penawaran belum termasuk ongkir; ongkir dinyatakan pada penawaran tertulis.
+Foto representasi jenis produk. Bukan SIPLah resmi.
 
-Isi repo ini satu berkas `index.html` mandiri berisi katalog 62 item (57 produk dan 5 paket), foto produk, pencarian, filter kategori, sortir harga, detail produk, dan formulir ringkasan pengajuan penawaran.
-
-Harga yang tampil adalah harga penawaran. Stok dan harga final dikonfirmasi platform sebelum surat pesanan diterbitkan, jadi angka di etalase belum menjadi tagihan dan belum mengikat kedua pihak. Alurnya: pengajuan, negosiasi tercatat, surat pesanan, pengiriman, pemeriksaan per item, BAST, baru invoice dibayar sesudah barang diterima.
-
-Okedeh App bukan SIPLah resmi dan tidak terintegrasi dengan Dapodik atau ARKAS.
+Regenerasi: `~/venv/bin/python buat-etalase.py` dari folder app.
+Publish tidak dilakukan skrip ini; `index.html` dan `sitemap.xml` siap dipublish parent.
