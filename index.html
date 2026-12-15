@@ -1,7 +1,7 @@
 <!doctype html><html lang="id"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Okedeh App - Toko Online ATK dan Sarpras Sekolah</title>
-<meta name="description" content="Toko online Okedeh App: ATK dan sarpras sekolah dari satu platform penyedia. Katalog, keranjang, checkout pengajuan, penawaran, BAST, invoice final, bayar sesudah BAST. Harga penawaran, ongkir dinyatakan di penawaran. Bukan SIPLah resmi.">
+<meta name="description" content="Toko online Okedeh App: ATK dan sarpras sekolah dari satu platform penyedia. Katalog, keranjang, checkout pengajuan, penawaran, BAST, invoice, bayar sesudah BAST. Harga penawaran, ongkir dinyatakan di penawaran. Bukan SIPLah resmi.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Okedeh App - Toko Online ATK dan Sarpras Sekolah">
 <meta property="og:description" content="Harga penawaran jelas, ongkir dinyatakan di penawaran, bayar setelah diterima, diperiksa, dan BAST.">
@@ -288,7 +288,7 @@ footer{background:var(--permukaan);border-top:1px solid var(--garis);padding:var
 .doc table{min-width:0}.doc th{background:#F6F7FB}
 .docsummary{max-width:420px;margin-left:auto}
 .doc .perforasi{border-top-color:#767B99}
-.cap{display:inline-block;border:3px double #14713C;color:#14713C;font-weight:900;padding:6px 14px;
+.cap{display:inline-block;border:3px double #14713C;color:#14713C;font-weight:900;font-size:1.375rem;letter-spacing:.08em;padding:8px 18px;
   transform:rotate(-2deg);margin-top:var(--space-2);animation:cap-mendarat var(--duration-layout) var(--ease-out)}
 .cap.wait{border-color:#8A5200;color:#8A5200}
 @keyframes cap-mendarat{from{opacity:0;transform:rotate(-2deg) scale(1.25)}to{opacity:1;transform:rotate(-2deg) scale(1)}}
@@ -493,6 +493,23 @@ img{max-width:100%}
   .paybox{padding:12px 14px;margin-top:14px}
   .docfoot{margin-top:20px}
 }
+
+/* Invoice lunas: cap terbaca, angka mobile utuh, cetak ringkas */
+@media (max-width:40rem){
+  .doctable th:nth-child(2),.doctable td:nth-child(2){width:13%}
+  .doctable th:nth-child(3),.doctable td:nth-child(3){width:29%}
+  .doctable th:nth-child(4),.doctable td:nth-child(4){width:8%}
+  .doctable th:nth-child(5),.doctable td:nth-child(5){width:10%}
+  .doctable th:nth-child(6),.doctable td:nth-child(6){width:20%}
+  .doctable th:nth-child(7),.doctable td:nth-child(7){width:20%}
+  .doctable td.num{font-size:11px;letter-spacing:-.02em}
+}
+@media print{
+  .cap{font-size:15pt;padding:5px 14px}
+  .sign{height:44px}
+  .docnotes{margin-top:10px}
+  .docfoot{margin-top:14px}
+}
 </style></head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><symbol id="ic-atk" viewBox="0 0 24 24"><path d="M4 20l1-4L16.5 4.5a2.1 2.1 0 013 3L8 19l-4 1z" fill="currentColor" opacity=".15"/><path d="M4 20l1-4L16.5 4.5a2.1 2.1 0 013 3L8 19l-4 1zM14.5 6.5l3 3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="ic-elektronik" viewBox="0 0 24 24"><path d="M4 8h16v9H4z" fill="currentColor" opacity=".15"/><path d="M7 8V4h10v4M4 8h16v8H4zM7 13h4M17 13h.01M7 16v4h10v-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="ic-kebersihan" viewBox="0 0 24 24"><path d="M9 3h4l1 4H8z" fill="currentColor" opacity=".15"/><path d="M10 3v4M8 7h6l1 4-2 10H9L7 11l1-4zM18 5l1.5-1.5M19 9h2.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="ic-mebel" viewBox="0 0 24 24"><path d="M6 3v9h11" fill="currentColor" opacity=".15"/><path d="M6 3v18M6 12h11v9M6 17h11M17 12l2-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="ic-olahraga" viewBox="0 0 24 24"><path d="M12 12m-9 0a9 9 0 1018 0a9 9 0 10-18 0" fill="currentColor" opacity=".15"/><path d="M12 3a9 9 0 100 18 9 9 0 000-18zM3.5 9h17M3.5 15h17M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="ic-paket" viewBox="0 0 24 24"><path d="M3 8l9-5 9 5v8l-9 5-9-5z" fill="currentColor" opacity=".15"/><path d="M3 8l9 5 9-5M12 13v8M3 8v8l9 5 9-5V8l-9-5-9 5zM7.5 5.5l9 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="ic-buku" viewBox="0 0 24 24"><path d="M12 6c-2-1.5-5-2-8-2v14c3 0 6 .5 8 2 2-1.5 5-2 8-2V4c-3 0-6 .5-8 2z" fill="currentColor" opacity=".15"/><path d="M12 6v14M12 6c-2-1.5-5-2-8-2v14c3 0 6 .5 8 2 2-1.5 5-2 8-2V4c-3 0-6 .5-8 2z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="ic-cetak" viewBox="0 0 24 24"><path d="M6 3h9l5 5v13H6z" fill="currentColor" opacity=".15"/><path d="M6 3h9l5 5v13H6zM15 3v5h5M9 13h7M9 17h7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="ic-beranda" viewBox="0 0 24 24"><path d="M4 11l8-7 8 7v9H4z" fill="currentColor" opacity=".15"/><path d="M4 11l8-7 8 7M6 9.5V20h12V9.5M10 20v-6h4v6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="ic-katalog" viewBox="0 0 24 24"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z" fill="currentColor" opacity=".15"/><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="ic-cari" viewBox="0 0 24 24"><path d="M11 11m-7 0a7 7 0 1014 0a7 7 0 10-14 0" fill="currentColor" opacity=".15"/><path d="M11 4a7 7 0 100 14 7 7 0 000-14zM16 16l5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="ic-keranjang" viewBox="0 0 24 24"><path d="M3 4h3l2.5 12h10L21 8H7" fill="currentColor" opacity=".15"/><path d="M3 4h3l2.5 12h10L21 8H7M9 20h.01M17 20h.01" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="ic-pesanan" viewBox="0 0 24 24"><path d="M6 3h12v18H6z" fill="currentColor" opacity=".15"/><path d="M6 3h12v18H6zM9 8h6M9 12h6M9 16h4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="ic-bandingkan" viewBox="0 0 24 24"><path d="M4 5h7v14H4zM13 5h7v14h-7z" fill="currentColor" opacity=".15"/><path d="M4 5h7v14H4zM13 5h7v14h-7zM6.5 9h2M15.5 9h2M6.5 13h2M15.5 13h2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="ic-akun" viewBox="0 0 24 24"><path d="M12 12m-9 0a9 9 0 1018 0a9 9 0 10-18 0" fill="currentColor" opacity=".15"/><path d="M12 3a9 9 0 100 18 9 9 0 000-18zM12 11a3 3 0 100-6 3 3 0 000 6zM5.5 19.5c1.5-3 4-4 6.5-4s5 1 6.5 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="ic-panel" viewBox="0 0 24 24"><path d="M4 4h16v16H4z" fill="currentColor" opacity=".15"/><path d="M4 4h16v16H4zM8 9h8M8 13h5M8 17h8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="ic-tambah" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" fill="currentColor" opacity=".15"/><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="ic-tawar" viewBox="0 0 24 24"><path d="M3 12V4h8l9 9-8 8-9-9z" fill="currentColor" opacity=".15"/><path d="M3 12V4h8l9 9-8 8-9-9zM7.5 7.5h.01" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="ic-unggah" viewBox="0 0 24 24"><path d="M12 16V4M7 9l5-5 5 5" fill="currentColor" opacity=".15"/><path d="M12 16V4M7 9l5-5 5 5M4 20h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="ic-unduh" viewBox="0 0 24 24"><path d="M12 4v12M7 11l5 5 5-5" fill="currentColor" opacity=".15"/><path d="M12 4v12M7 11l5 5 5-5M4 20h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="ic-salin" viewBox="0 0 24 24"><path d="M9 9h11v11H9z" fill="currentColor" opacity=".15"/><path d="M9 9h11v11H9zM5 15H4V4h11v1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="ic-saring" viewBox="0 0 24 24"><path d="M4 5h16l-6 7v6l-4 2v-8L4 5z" fill="currentColor" opacity=".15"/><path d="M4 5h16l-6 7v6l-4 2v-8L4 5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="ic-urutkan" viewBox="0 0 24 24"><path d="M8 4v13M5 14l3 3 3-3M16 20V7M13 10l3-3 3 3" fill="currentColor" opacity=".15"/><path d="M8 4v13M5 14l3 3 3-3M16 20V7M13 10l3-3 3 3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="ic-tutup" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" fill="currentColor" opacity=".15"/><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="ic-kembali" viewBox="0 0 24 24"><path d="M20 12H5M10 6l-6 6 6 6" fill="currentColor" opacity=".15"/><path d="M20 12H5M10 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="ic-diajukan" viewBox="0 0 24 24"><path d="M6 3h9l5 5v13H6z" fill="currentColor" opacity=".15"/><path d="M6 3h9l5 5v13H6zM15 3v5h5M10 16l5-5M10 11h5v5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="ic-negosiasi" viewBox="0 0 24 24"><path d="M4 7h13M13 4l3 3-3 3M20 17H7M11 14l-3 3 3 3" fill="currentColor" opacity=".15"/><path d="M4 7h13M13 4l3 3-3 3M20 17H7M11 14l-3 3 3 3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="ic-sepakat" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7" fill="currentColor" opacity=".15"/><path d="M5 13l4 4L19 7M12 20a8 8 0 100-16 8 8 0 000 16z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="ic-surat" viewBox="0 0 24 24"><path d="M6 3h12v18H6z" fill="currentColor" opacity=".15"/><path d="M6 3h12v18H6zM9 8h6M9 12h6M15 16.5a2.5 2.5 0 105 0 2.5 2.5 0 10-5 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="ic-dikirim" viewBox="0 0 24 24"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7" fill="currentColor" opacity=".15"/><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7M7 19a2 2 0 100-4 2 2 0 000 4zM17 19a2 2 0 100-4 2 2 0 000 4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="ic-diperiksa" viewBox="0 0 24 24"><path d="M4 10l8-6 8 6v10H4z" fill="currentColor" opacity=".15"/><path d="M4 10l8-6 8 6M6 9v11h12V9M9.5 14.5l2 2 3.5-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="ic-bast" viewBox="0 0 24 24"><path d="M6 3h12v18H6z" fill="currentColor" opacity=".15"/><path d="M6 3h12v18H6zM9 17c1.5-2 3-2 4 0M14 17c1.5-2 3-2 4 0M9 8h6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="ic-invoice" viewBox="0 0 24 24"><path d="M6 3h12v18l-2-1.5L14 21l-2-1.5L10 21l-2-1.5L6 21z" fill="currentColor" opacity=".15"/><path d="M6 3h12v18l-2-1.5L14 21l-2-1.5L10 21l-2-1.5L6 21zM9 8h6M9 12h6M9 16h4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="ic-lunas" viewBox="0 0 24 24"><path d="M12 12m-9 0a9 9 0 1018 0a9 9 0 10-18 0" fill="currentColor" opacity=".15"/><path d="M12 3a9 9 0 100 18 9 9 0 000-18zM8.5 12.5l2.5 2.5 4.5-5.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="ic-komplain" viewBox="0 0 24 24"><path d="M12 4L2.5 20h19z" fill="currentColor" opacity=".15"/><path d="M12 4L2.5 20h19zM12 10v5M12 17.5h.01" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="ic-batal" viewBox="0 0 24 24"><path d="M6 3h12v18H6z" fill="currentColor" opacity=".15"/><path d="M6 3h12v18H6zM9 9l6 6M15 9l-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="ic-stok-ada" viewBox="0 0 24 24"><path d="M3 8l9-5 9 5v8l-9 5-9-5z" fill="currentColor" opacity=".15"/><path d="M3 8l9 5 9-5M12 13v8M3 8v8l9 5 9-5V8l-9-5-9 5zM9.5 16l2 2 3.5-3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="ic-stok-habis" viewBox="0 0 24 24"><path d="M3 8l9-5 9 5v8l-9 5-9-5z" fill="currentColor" opacity=".15"/><path d="M3 8l9 5 9-5M12 13v8M3 8v8l9 5 9-5V8l-9-5-9 5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="ic-peringatan" viewBox="0 0 24 24"><path d="M12 4L2.5 20h19z" fill="currentColor" opacity=".15"/><path d="M12 4L2.5 20h19zM12 10v5M12 17.5h.01" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="ic-info" viewBox="0 0 24 24"><path d="M12 12m-9 0a9 9 0 1018 0a9 9 0 10-18 0" fill="currentColor" opacity=".15"/><path d="M12 3a9 9 0 100 18 9 9 0 000-18zM12 11v5M12 8h.01" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="ic-berhasil" viewBox="0 0 24 24"><path d="M12 12m-9 0a9 9 0 1018 0a9 9 0 10-18 0" fill="currentColor" opacity=".15"/><path d="M12 3a9 9 0 100 18 9 9 0 000-18zM8.5 12.5l2.5 2.5 4.5-5.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="ic-galat" viewBox="0 0 24 24"><path d="M12 12m-9 0a9 9 0 1018 0a9 9 0 10-18 0" fill="currentColor" opacity=".15"/><path d="M12 3a9 9 0 100 18 9 9 0 000-18zM9 9l6 6M15 9l-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="ic-dokumen" viewBox="0 0 24 24"><path d="M6 3h9l5 5v13H6z" fill="currentColor" opacity=".15"/><path d="M6 3h9l5 5v13H6zM15 3v5h5M9 13h7M9 17h7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="ic-arsip" viewBox="0 0 24 24"><path d="M3 8h18v12H3zM3 8l2-4h14l2 4" fill="currentColor" opacity=".15"/><path d="M3 8h18v12H3zM3 8l2-4h14l2 4M10 13h4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="ic-simpan" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z" fill="currentColor" opacity=".15"/><path d="M6 3h12v18l-6-4-6 4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="ic-impor" viewBox="0 0 24 24"><path d="M12 4v10M8 10l4 4 4-4" fill="currentColor" opacity=".15"/><path d="M12 4v10M8 10l4 4 4-4M4 17v3h16v-3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="ic-laporan" viewBox="0 0 24 24"><path d="M5 20V10M12 20V4M19 20v-8" fill="currentColor" opacity=".15"/><path d="M5 20V10M12 20V4M19 20v-8M3 20h18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="ic-keluar" viewBox="0 0 24 24"><path d="M15 4h5v16h-5M10 8l-4 4 4 4M6 12h11" fill="currentColor" opacity=".15"/><path d="M15 4h5v16h-5M10 8l-4 4 4 4M6 12h11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol></svg>
@@ -517,7 +534,7 @@ img{max-width:100%}
 <p class="lead">Barang disediakan Okedeh App sendiri. Harga satuan penawaran terlihat sebelum pesan, ongkir dinyatakan di penawaran, dan pembayaran dilakukan sesudah barang diperiksa dan BAST.</p>
 <div class="hero-actions"><a class="btn primary big" href="#katalog"><svg class="ic " aria-hidden="true" focusable="false"><use href="#ic-katalog"/></svg> Lihat Katalog</a>
 <a class="btn ghost big" href="#/bantuan"><svg class="ic " aria-hidden="true" focusable="false"><use href="#ic-dokumen"/></svg> Cara Belanja</a></div>
-<p class="muted small">Etalase statis per 2026-12-15. Alur toko berjalan lokal di peramban ini; penawaran final, stok, ongkir, dan pembayaran nyata dikonfirmasi platform. Bukan SIPLah resmi. Foto representasi jenis produk, merek dan kemasan dapat berbeda.</p>
+<p class="muted small">Etalase statis per 2026-12-15. Alur toko berjalan lokal di peramban ini; penawaran yang disepakati, stok, ongkir, dan pembayaran nyata dikonfirmasi platform. Bukan SIPLah resmi. Foto representasi jenis produk, merek dan kemasan dapat berbeda.</p>
 <div id="simpan-ringkas"></div>
 </div>
 <div class="hero-doc" aria-label="Contoh alur dokumen">
@@ -528,7 +545,7 @@ img{max-width:100%}
 <li><svg class="ic " aria-hidden="true" focusable="false"><use href="#ic-negosiasi"/></svg> Penawaran berversi, ongkir dinyatakan jelas</li>
 <li><svg class="ic " aria-hidden="true" focusable="false"><use href="#ic-dikirim"/></svg> Barang dikirim dan diperiksa per item</li>
 <li><svg class="ic " aria-hidden="true" focusable="false"><use href="#ic-bast"/></svg> BAST dengan pengecualian tercatat</li>
-<li><svg class="ic " aria-hidden="true" focusable="false"><use href="#ic-invoice"/></svg> Invoice final, bayar, kuitansi, arsip</li>
+<li><svg class="ic " aria-hidden="true" focusable="false"><use href="#ic-invoice"/></svg> Invoice, bayar, kuitansi, arsip</li>
 </ol></div></section>
 <div class="trust-strip">
 <p><svg class="ic " aria-hidden="true" focusable="false"><use href="#ic-lunas"/></svg> Bayar sesudah BAST</p>
@@ -565,7 +582,7 @@ img{max-width:100%}
 <p>Coba kata yang lebih umum, misalnya pulpen, kertas, atau tinta, atau hapus filter kategori, stok, dan harga.</p>
 <button type="button" class="btn ghost" id="reset-filter">Reset Pencarian dan Filter</button></div>
 <noscript><div class="empty"><h3>Katalog membutuhkan JavaScript</h3>
-<p>Pencarian, keranjang, dan checkout etalase berjalan di peramban. Harga dan stok final tetap dikonfirmasi platform.</p></div></noscript>
+<p>Pencarian, keranjang, dan checkout etalase berjalan di peramban. Harga dan stok yang disepakati tetap dikonfirmasi platform.</p></div></noscript>
 </section>
 <section id="terakhir-dilihat" aria-label="Terakhir dilihat"></section>
 <section id="cara" class="panel"><h2>Cara Pesan</h2>
@@ -574,8 +591,8 @@ img{max-width:100%}
 <li><strong>Checkout pengajuan</strong> dengan data sekolah, pemesan, penyetuju berbeda, dan penerima.</li>
 <li><strong>Penawaran berversi</strong> berisi total dan ongkir yang dinyatakan jelas, lalu surat pesanan terkunci.</li>
 <li><strong>Barang dikirim dan diperiksa per item,</strong> lalu BAST dibuat dari jumlah yang benar-benar lulus.</li>
-<li><strong>Bayar sesudah BAST</strong> sesuai invoice final, jatuh tempo 14 hari, kuitansi sesudah lunas.</li></ol>
-<p class="muted small">Di etalase statis ini pengajuan, panel platform, dan verifikasi pembayaran adalah catatan dan simulasi lokal berlabel. Identitas badan usaha, status PKP, rekening, wilayah layanan, stok, dan ongkir final dikonfirmasi platform sebelum transaksi nyata.</p>
+<li><strong>Bayar sesudah BAST</strong> sesuai invoice, jatuh tempo 14 hari, kuitansi sesudah lunas.</li></ol>
+<p class="muted small">Di etalase statis ini pengajuan, panel platform, dan verifikasi pembayaran adalah catatan dan simulasi lokal berlabel. Identitas badan usaha, status PKP, rekening, wilayah layanan, stok, dan ongkir yang disepakati dikonfirmasi platform sebelum transaksi nyata.</p>
 <p><a href="#/bantuan">Bantuan lengkap untuk guru, TU, dan bendahara</a></p></section>
 </div>
 <section id="view-keranjang" hidden></section>
@@ -668,7 +685,7 @@ SEPAKAT:"Platform mengonfirmasi dan mereservasi stok komponen.",
 DIKONFIRMASI_PLATFORM:"Platform mengirim barang dan menerbitkan surat jalan.",
 DIKIRIM:"Pembeli memeriksa barang per item saat tiba.",
 DITERIMA_DIPERIKSA:"Pembeli membuat BAST dari hasil pemeriksaan.",
-BAST:"Platform menerbitkan invoice final dari nilai BAST.",
+BAST:"Platform menerbitkan invoice dari nilai BAST.",
 MENUNGGU_PEMBAYARAN:"Pembeli membayar dan mengunggah bukti, platform merekonsiliasi.",
 LUNAS:"Pembeli menyelesaikan pesanan.",SELESAI:"Pesanan selesai. Bundel arsip siap diunduh dan bisa dipesan ulang.",
 KOMPLAIN:"Platform meninjau komplain, menyetujui retur, atau mengirim pengganti. Pembeli bisa membuat BAST berpengecualian.",
@@ -718,7 +735,7 @@ return rupiah(p.harga)+" <small>/"+esc(p.satuan)+" informasi</small>";}
 function peringatanPagu(p){if(p.pagu&&p.pasarMin&&p.pasarMin>p.pagu)
 return "<p class='warn-text small'><strong>Harga pasar di atas pagu RKAS.</strong> Pagu "+rupiah(p.pagu)+
 ", pasar terendah "+rupiah(p.pasarMin)+(p.pasarMax?"-"+rupiah(p.pasarMax):"")+
-" dicek "+esc(p.tanggalPasar||"-")+". Harga final hasil penawaran, jangan anggap pagu sebagai harga jual.</p>";
+" dicek "+esc(p.tanggalPasar||"-")+". Harga yang disepakati hasil penawaran, jangan anggap pagu sebagai harga jual.</p>";
 return "";}
 function renderKatalog(){const q=$("#cari").value,urut=$("#urut").value;
 const fStok=$("#filter-stok")?.value||"",fHarga=parseInt($("#filter-harga")?.value||"0"),
@@ -792,7 +809,7 @@ function ringkasanHtml(h,judul){return '<div class="panel ringkasan-lengket" ari
 '<p class="total-akhir"><span>Total barang sementara</span><span>'+rupiah(h.totalBarang)+"</span></p></div>"+
 '<p class="muted small">Harga termasuk pajak. DPP '+rupiah(h.pajak.dpp)+", DPP nilai lain "+
 rupiah(h.pajak.dppNilaiLain)+", PPN "+(h.pajak.rateBp/100)+"% "+rupiah(h.pajak.ppn)+
-" dari total barang sementara. Rincian pajak final dihitung dari total disepakati termasuk ongkir. "+
+" dari total barang sementara. Rincian pajak dihitung dari total disepakati termasuk ongkir. "+
 "Ongkir bukan nol: ongkir pasti dinyatakan pada penawaran sebelum sepakat.</p></div>";}
 
 
@@ -824,7 +841,7 @@ el.innerHTML=isi+'<div class="twocol"><div><div class="row">'+
 '<button type="button" class="btn danger" id="kosongkan-keranjang">Kosongkan Keranjang</button></div>'+
 '<p class="muted small" id="salin-info" role="status"></p>'+
 "<p class='muted small'>Checkout di etalase ini membuat pengajuan lokal, bukan pembayaran. "+
-"Bayar hanya sesudah barang diperiksa, BAST, dan invoice final.</p></div>"+
+"Bayar hanya sesudah barang diperiksa, BAST, dan invoice.</p></div>"+
 ringkasanHtml(h,"Ringkasan keranjang")+"</div>";
 $("#kosongkan-keranjang").onclick=()=>{if(confirm("Kosongkan seluruh keranjang lokal?")){
 S.keranjang=[];simpan();renderKeranjang();renderKatalog();}};
@@ -934,7 +951,7 @@ esc(nilai.source_fund||"BOSP")+(nilai.note?"<br>Catatan: "+esc(nilai.note):"")+"
 "dari akun penyetuju dan bukan tanda tangan elektronik.</span></label>"+
 (galat.approval?'<p class="field-error" id="err-approval">'+esc(galat.approval)+"</p>":"")+
 "<p class='muted small'>Mengirim pengajuan belum berarti sepakat dan belum ada pembayaran. "+
-"Penawaran tertulis termasuk ongkir pasti dibahas sesudah pengajuan, bayar sesudah BAST dan invoice final.</p>";}
+"Penawaran tertulis termasuk ongkir pasti dibahas sesudah pengajuan, bayar sesudah BAST dan invoice.</p>";}
 el.innerHTML="<h2>Checkout Pengajuan</h2>"+
 "<p class='muted'>Tiga langkah pendek. Draf tersimpan lokal, ringkasan selalu terlihat, "+
 "tidak ada pembayaran di tahap ini.</p>"+
@@ -1055,7 +1072,7 @@ if(["LUNAS","SELESAI"].includes(o.status))jenis.push("kuitansi");
 return jenis;}
 const NAMA_DOKUMEN={negosiasi:"Berita Acara Negosiasi","surat-pesanan":"Surat Pesanan",
 proforma:"Proforma Invoice","surat-jalan":"Surat Jalan",pemeriksaan:"Berita Acara Pemeriksaan",
-bast:"Berita Acara Serah Terima (BAST)",invoice:"Invoice Final",kuitansi:"Kuitansi",bundel:"Bundel Arsip"};
+bast:"Berita Acara Serah Terima (BAST)",invoice:"Invoice",kuitansi:"Kuitansi",bundel:"Bundel Arsip"};
 function renderDetailPesanan(code){const el=$("#view-detail-pesanan");const o=cariPesanan(code);
 if(!o){el.innerHTML="<h2>Pesanan tidak ditemukan</h2>"+'<div class="empty">'+ikon("pesanan","xl")+
 "<h3>Nomor "+esc(code)+" tidak ada di peramban ini</h3>"+
@@ -1067,7 +1084,7 @@ let isi='<p class="crumb"><a href="#/pesanan">Pesanan Saya</a> / <span aria-curr
 esc(o.code)+"</span></p><h2>Pesanan <span class='mono'>"+esc(o.code)+"</span></h2>"+
 "<p>"+badgeStatus(o)+" <strong>"+esc(GILIRAN[o.status]||"")+"</strong></p>"+
 "<p class='muted small'>Catatan lokal di peramban ini, belum terkirim ke server. "+
-"Penawaran final, stok, ongkir, dan pembayaran nyata dikonfirmasi platform. "+
+"Penawaran yang disepakati, stok, ongkir, dan pembayaran nyata dikonfirmasi platform. "+
 "Panel simulasi platform hanya untuk mencoba alur.</p>"+progresHtml(o)+
 '<div class="twocol"><div><section class="panel"><h3>Sekolah dan pengiriman</h3><p><strong>'+
 esc(o.sekolah.school_name)+"</strong><br>"+esc(o.sekolah.address)+", "+esc(o.sekolah.kota_tujuan)+
@@ -1091,7 +1108,7 @@ rupiah(totalInvoice(o))+"</span></p></div>"+
 "<p class='muted small'>DPP "+rupiah(pajak.dpp)+", DPP nilai lain "+rupiah(pajak.dppNilaiLain)+
 ", PPN "+(pajak.rateBp/100)+"% "+rupiah(pajak.ppn)+". Terbilang: <em>"+
 esc(terbilang(totalInvoice(o)))+"</em>.</p>"+
-(o.invoice?"<p>Invoice final <strong class='mono'>"+esc(o.invoice.no)+"</strong>, jatuh tempo "+
+(o.invoice?"<p>Invoice <strong class='mono'>"+esc(o.invoice.no)+"</strong>, jatuh tempo "+
 tanggalSaja(o.invoice.due)+". Terbayar terverifikasi simulasi "+rupiah(terbayarTerverifikasi(o))+
 ", sisa <strong>"+rupiah(sisa)+"</strong>.</p>":"")+"</section>"+
 penawaranHtml(o)+tindakanPembeliHtml(o)+
@@ -1106,8 +1123,8 @@ dokumenTersedia(o).map(j=>'<li><a href="#/dokumen/'+esc(o.code)+"/"+j+'">'+ikon(
 ikon("arsip","sm")+" Cetak Semua Dokumen</a>"+
 '<button type="button" class="btn ghost small" id="unduh-bundel">'+ikon("unduh","sm")+
 " Unduh Bundel Arsip</button></div>"+
-(o.approvedVersion&&!o.bast?"<p class='muted small'>Proforma tersedia sebelum BAST dan bukan tagihan final. "+
-"Invoice final hanya terbit sesudah BAST.</p>":"")+"</section>"+
+(o.approvedVersion&&!o.bast?"<p class='muted small'>Proforma tersedia sebelum BAST dan bukan tagihan pembayaran. "+
+"Invoice hanya terbit sesudah BAST.</p>":"")+"</section>"+
 '<section class="panel"><h3>Riwayat status</h3><ol class="timeline">'+
 o.events.map(e=>"<li><strong>"+esc(STATUS_LABEL[e.to]||e.to)+"</strong> &middot; "+
 tanggalId(e.created)+" &middot; "+esc(e.actor)+"<br><span class='muted small'>"+esc(e.note)+
@@ -1123,7 +1140,7 @@ o.offers.map(v=>{const terakhir=v.version===o.offers.length;
 const lawan=v.actor==="pembeli"?"platform (simulasi)":"pembeli";
 return "<tr><td>v"+v.version+"<br><span class='muted small'>"+tanggalId(v.created)+"</span></td><td>"+
 esc(v.actor)+"</td><td class='num'>"+rupiah(v.subtotal)+"</td><td class='num'>-"+rupiah(v.discount)+
-"</td><td class='num'>"+(v.shippingDeclared?rupiah(v.shipping):"ditetapkan pada penawaran final")+
+"</td><td class='num'>"+(v.shippingDeclared?rupiah(v.shipping):"ditetapkan pada penawaran yang disepakati")+
 "</td><td class='num'><strong>"+rupiah(v.total)+"</strong>"+
 (v.note?"<br><span class='muted small'>"+esc(v.note)+"</span>":"")+"</td><td>"+esc(v.status)+"</td><td>"+
 (boleh&&terakhir&&v.status==="diajukan"&&v.shippingDeclared?
@@ -1164,7 +1181,7 @@ if(o.status==="KOMPLAIN")isi+='<form id="form-komplain"><label>Komplain atau per
 '<textarea id="isi-komplain" placeholder="Item apa, masalahnya apa, minta pengganti atau retur">'+
 esc(o.complaint||"")+'</textarea></label><button type="submit" class="btn ghost">Catat Komplain</button></form>';}
 else if(o.status==="MENUNGGU_PEMBAYARAN"){const sisa=totalInvoice(o)-terbayarTerverifikasi(o);
-isi+="<p>Bayar sesudah BAST sesuai invoice final <strong class='mono'>"+esc(o.invoice.no)+
+isi+="<p>Bayar sesudah BAST sesuai invoice <strong class='mono'>"+esc(o.invoice.no)+
 "</strong>. Rekening tujuan dikonfirmasi platform di luar etalase statis ini; "+
 "etalase tidak menampilkan nomor rekening, VA, atau QRIS.</p>"+
 '<form id="form-bayar"><label>Nominal pembayaran tercatat lokal (Rp)'+
@@ -1226,9 +1243,9 @@ else if(["KOMPLAIN","RETUR"].includes(o.status))isi+=
 ikon("dikirim")+" Setujui Retur (Simulasi)</button>":"")+
 formKirimHtml(o,"Kirim Pengganti dan Terbitkan Surat Jalan");
 else if(o.status==="BAST")isi+="<p>BAST <strong class='mono'>"+esc(o.bast.no)+
-"</strong> bernilai "+rupiah(o.bast.total)+". Terbitkan invoice final dari nilai BAST.</p>"+
+"</strong> bernilai "+rupiah(o.bast.total)+". Terbitkan invoice dari nilai BAST.</p>"+
 '<button type="button" class="btn primary" id="terbitkan-invoice">'+ikon("invoice")+
-" Terbitkan Invoice Final (Simulasi)</button>";
+" Terbitkan Invoice (Simulasi)</button>";
 else if(o.status==="MENUNGGU_PEMBAYARAN"){const menunggu=o.payments.filter(p=>p.status==="menunggu_verifikasi");
 isi+=menunggu.length?menunggu.map(p=>"<p>Pembayaran <strong>"+rupiah(p.amount)+"</strong> ("+
 esc(p.proofName||"tanpa nama bukti")+") menunggu rekonsiliasi simulasi.</p>"+
@@ -1375,12 +1392,12 @@ ratioDiscount:diskonRasio};
 transisi(o,"BAST","pembeli","BAST "+o.bast.no+" nilai lulus "+bastTotal);
 segarkan(o,"BAST terbit lokal dengan pengecualian tercatat bila ada item bermasalah.");};
 const terbitkan=$("#terbitkan-invoice");
-if(terbitkan)terbitkan.onclick=()=>{if(!o.bast){pesan("Invoice final hanya sesudah BAST.","error");return;}
+if(terbitkan)terbitkan.onclick=()=>{if(!o.bast){pesan("Invoice hanya sesudah BAST.","error");return;}
 const due=new Date(Date.now()+14*864e5).toISOString();
 o.invoice={no:"INV/"+o.code,at:kini(),due};
 transisi(o,"MENUNGGU_PEMBAYARAN","platform (simulasi)",
-"Invoice final "+o.invoice.no+" jatuh tempo "+tanggalSaja(due));
-segarkan(o,"Invoice final terbit lokal. Pembeli membayar sesudah BAST sesuai invoice.");};
+"Invoice "+o.invoice.no+" jatuh tempo "+tanggalSaja(due));
+segarkan(o,"Invoice terbit lokal. Pembeli membayar sesudah BAST sesuai invoice.");};
 const formBayar=$("#form-bayar");
 if(formBayar)formBayar.onsubmit=async e=>{e.preventDefault();
 const nominal=parseInt($("#bayar-nominal").value);const galat=$("#bayar-galat");
@@ -1451,15 +1468,20 @@ let cap="";
 if(jenis==="invoice")cap='<div class="cap'+(terbayar>=total&&total>0?"":" wait")+'">'+
 (terbayar>=total&&total>0?"LUNAS":(terbayar>0?"DIBAYAR SEBAGIAN":"BELUM DIBAYAR"))+"</div>";
 if(jenis==="bast")cap='<div class="cap">BAST</div>';
-if(jenis==="proforma")cap='<div class="cap wait">PROFORMA, BUKAN TAGIHAN FINAL</div>';
+if(jenis==="proforma")cap='<div class="cap wait">PROFORMA, BUKAN TAGIHAN PEMBAYARAN</div>';
 if(jenis==="kuitansi")cap='<div class="cap">LUNAS</div>';
 const versiRows=o.offers.map(v=>"<tr><td>v"+v.version+"</td><td>"+esc(v.actor)+"</td><td>"+
 rupiah(v.subtotal)+"</td><td>"+rupiah(v.discount)+"</td><td>"+
-(v.shippingDeclared?rupiah(v.shipping):"ditetapkan pada penawaran final")+"</td><td>"+rupiah(v.total)+
+(v.shippingDeclared?rupiah(v.shipping):"ditetapkan pada penawaran yang disepakati")+"</td><td>"+rupiah(v.total)+
 "</td><td>"+esc(v.status)+"</td></tr>").join("");
 const kodeVerifikasi=sidik("Okedeh App "+no+" pesanan "+o.code+" total "+total+" status "+o.status);
 const sisaBayar=Math.max(0,total-terbayar);
 const statusBayar=terbayar>=total&&total>0?"LUNAS":(terbayar>0?"DIBAYAR SEBAGIAN":"BELUM DIBAYAR");
+const lunas=statusBayar==="LUNAS";
+const bayarTerverifikasi=o.payments.filter(x=>x.status==="terverifikasi_simulasi");
+const bayarTerakhir=bayarTerverifikasi[bayarTerverifikasi.length-1]||null;
+const tanggalBayar=bayarTerakhir?(bayarTerakhir.verifiedAt||bayarTerakhir.created):(o.receipt?o.receipt.at:null);
+const metodeBayar=bayarTerakhir&&bayarTerakhir.method?bayarTerakhir.method:"transfer bank";
 const barisPenjual=[];
 if(DATA.platform.alamat)barisPenjual.push(esc(DATA.platform.alamat));
 const kotaProv=[DATA.platform.kota,DATA.platform.provinsi].filter(Boolean).join(", ");
@@ -1478,13 +1500,21 @@ esc(DATA.platform.atasNama||DATA.platform.legal)+"</strong>.</p>":
 "Pembayaran dicatat dengan mengunggah bukti pembayaran di Pesanan Saya.</p>";
 let kotakBayar="";
 if(jenis==="proforma")kotakBayar="<section class='paybox'><h2>Pembayaran</h2>"+
-"<p><strong>Proforma ini bukan tagihan final dan tidak untuk dibayar.</strong> Nilai proforma "+
-rupiah(total)+". Invoice final terbit sesudah barang diperiksa dan BAST dibuat, "+
+"<p><strong>Proforma ini bukan tagihan pembayaran dan tidak untuk dibayar.</strong> Nilai proforma "+
+rupiah(total)+". Invoice terbit sesudah barang diperiksa dan BAST dibuat, "+
 "dari nilai barang yang lulus.</p></section>";
 else if(jenis==="kuitansi")kotakBayar="<section class='paybox'><h2>Pembayaran diterima</h2>"+
 "<p>Diterima pembayaran sebesar <strong>"+rupiah(terbayar)+"</strong> untuk invoice "+
 "<span class='mono'>"+esc(o.invoice?o.invoice.no:"-")+"</span>. Status: <strong>LUNAS</strong>, "+
 "sisa tagihan "+rupiah(0)+".</p><p>Terbilang: <em>"+esc(terbilang(terbayar))+"</em></p></section>";
+else if(jenis==="invoice"&&lunas)kotakBayar="<section class='paybox'><h2>Bukti pembayaran</h2>"+
+"<p>Status: <strong>LUNAS</strong>. Pembayaran diterima sebesar <strong>"+rupiah(terbayar)+
+"</strong> dari total tagihan "+rupiah(total)+", sisa tagihan <strong>"+rupiah(0)+"</strong>.</p>"+
+"<p>Tanggal pembayaran: <strong>"+(tanggalBayar?tanggalSaja(tanggalBayar):"-")+
+"</strong> &middot; metode: <strong>"+esc(metodeBayar)+"</strong> atas nama <strong>"+
+esc(DATA.platform.legal)+"</strong>.</p>"+
+"<p>Invoice <strong class='mono'>"+esc(no)+"</strong> &middot; kuitansi <strong class='mono'>"+
+esc(nomorDokumen(o,"kuitansi"))+"</strong>. Terima kasih, pembayaran pesanan ini sudah selesai.</p></section>";
 else if(jenis==="invoice")kotakBayar="<section class='paybox'><h2>Pembayaran</h2>"+
 "<p>Metode: <strong>transfer bank</strong> atas nama <strong>"+esc(DATA.platform.legal)+
 "</strong>.</p>"+tujuanBayar+
@@ -1497,7 +1527,7 @@ statusBayar+"</strong>.</p>"+
 "platform merekonsiliasi nominal yang masuk.</p></section>";
 else kotakBayar="<section class='paybox'><h2>Pembayaran</h2>"+
 "<p>Pembayaran dilakukan sesudah barang diterima, diperiksa per item, dan BAST dibuat, "+
-"berdasarkan invoice final yang terbit dari nilai barang yang lulus.</p></section>";
+"berdasarkan invoice yang terbit dari nilai barang yang lulus.</p></section>";
 const diskonTampil=o.bast&&["bast","invoice","kuitansi"].includes(jenis)?o.bast.ratioDiscount:o.discount;
 const subtotalTampil=o.bast&&["bast","invoice","kuitansi"].includes(jenis)?o.bast.acceptedSubtotal:o.subtotal;
 return '<article class="doc"><header class="dochead"><div>'+
@@ -1518,11 +1548,13 @@ return '<article class="doc"><header class="dochead"><div>'+
 "<br>Surat pesanan: PO/"+esc(o.code)+"<br>Surat jalan: "+
 (o.shipment?"SJ/"+esc(o.code):"-")+"<br>BAST: "+esc(o.bast?o.bast.no:"-")+
 "<br>Proforma: "+(o.approvedVersion?"PROFORMA/"+esc(o.code):"-")+
-"<br>Invoice final: "+esc(o.invoice?o.invoice.no:"-")+
-"<br>Jatuh tempo: "+(o.invoice?tanggalSaja(o.invoice.due):"-")+
+"<br>Invoice: "+esc(o.invoice?o.invoice.no:"-")+
+((lunas&&["invoice","kuitansi"].includes(jenis))?"<br>Tanggal lunas: "+
+(tanggalBayar?tanggalSaja(tanggalBayar):"-")+"<br>Kuitansi: "+esc(nomorDokumen(o,"kuitansi")):
+"<br>Jatuh tempo: "+(o.invoice?tanggalSaja(o.invoice.due):"-"))+
 "<br>Status pesanan lokal: "+esc(STATUS_LABEL[o.status]||o.status)+"</p></div></section>"+
-(jenis==="proforma"?"<p><strong>Proforma ini bukan tagihan final dan tidak untuk dibayar.</strong> "+
-"Invoice final hanya terbit sesudah barang diperiksa dan BAST dibuat dari nilai barang lulus.</p>":"")+
+(jenis==="proforma"?"<p><strong>Proforma ini bukan tagihan pembayaran dan tidak untuk dibayar.</strong> "+
+"Invoice hanya terbit sesudah barang diperiksa dan BAST dibuat dari nilai barang lulus.</p>":"")+
 (jenis==="kuitansi"?"<p>Kuitansi ini diterbitkan sesudah pembayaran terverifikasi sebesar "+
 rupiah(terbayar)+" untuk invoice "+esc(o.invoice?o.invoice.no:"-")+".</p>":"")+
 "<h2>Rincian barang dari snapshot pesanan</h2>"+
@@ -1544,7 +1576,7 @@ versiRows+"</tbody></table></div>":"")+
 "<p class='docstatus'>Status pembayaran: <strong>"+statusBayar+"</strong> &middot; terbayar "+rupiah(terbayar)+
 " &middot; sisa "+rupiah(sisaBayar)+".</p></section>"+kotakBayar+
 "<section class='docnotes'><h2>Ketentuan</h2>"+
-"<p>Dokumen final tidak diedit diam-diam dan tanggalnya tanggal terbit. Perubahan harga atau "+
+"<p>Dokumen terbit tidak diedit diam-diam dan tanggalnya tanggal terbit. Perubahan harga atau "+
 "syarat sesudah sepakat membuat versi penawaran baru dan persetujuan ulang. "+
 "Invoice ini bukan faktur pajak. Faktur pajak diterbitkan platform bila PKP lewat jalur "+
 "pajak yang berlaku bila wajib.</p></section>"+
@@ -1581,14 +1613,17 @@ if(!o){el.innerHTML="<h2>Dokumen tidak ditemukan</h2><p>Pesanan "+esc(code)+
 if(jenis!=="bundel"&&!dokumenTersedia(o).includes(jenis)){
 el.innerHTML="<h2>Dokumen belum bisa terbit</h2><p>"+esc(NAMA_DOKUMEN[jenis]||jenis)+
 " belum tersedia pada tahap "+esc(STATUS_LABEL[o.status]||o.status)+
-". Invoice final hanya sesudah BAST, kuitansi hanya sesudah lunas lokal.</p>"+
+". Invoice hanya sesudah BAST, kuitansi hanya sesudah lunas lokal.</p>"+
 "<a class='btn primary' href='#/pesanan/"+esc(o.code)+"'>Kembali ke Pesanan</a>";return;}
 const isi=jenis==="bundel"?'<div class="bundel"><h2>Bundel Arsip '+esc(o.code)+"</h2>"+
 dokumenTersedia(o).map(j=>dokumenHtml(o,j)).join("")+"</div>":dokumenHtml(o,jenis);
 el.innerHTML='<p class="noprint crumb"><a href="#/pesanan/'+esc(o.code)+'">Kembali ke Pesanan</a></p>'+
 isi+'<p class="noprint row"><button type="button" class="btn primary" id="cetak-dokumen">'+
 ikon("cetak")+" Cetak atau Simpan PDF A4</button>"+
-'<a class="btn ghost" href="#/pesanan/'+esc(o.code)+'">Kembali ke Pesanan</a></p>';
+'<a class="btn ghost" href="#/pesanan/'+esc(o.code)+'">Kembali ke Pesanan</a>'+
+(jenis==="invoice"&&dokumenTersedia(o).includes("kuitansi")?
+'<a class="btn ghost" href="#/pesanan/'+esc(o.code)+'/dokumen/kuitansi">Lihat Kuitansi '+
+esc(nomorDokumen(o,"kuitansi"))+'</a>':"")+'</p>';
 $("#cetak-dokumen").onclick=()=>window.print();}
 
 
@@ -1630,7 +1665,7 @@ function modeDetailHtml(p){
 if(p.kat==="buku-pelajaran")return "<section class='panel warn'><h3>Identitas buku: TIDAK DITEMUKAN</h3>"+
 "<p>Judul resmi, penerbit, ISBN, dan SK kelayakan untuk kode RKAS ini <strong>TIDAK DITEMUKAN</strong> "+
 "di data katalog. Etalase tidak mengarangnya. Isi identitas buku yang sekolah maksud untuk minta penawaran; "+
-"harga acuan RKAS "+rupiah(p.harga)+" belum harga final.</p>"+
+"harga acuan RKAS "+rupiah(p.harga)+" belum harga yang disepakati.</p>"+
 '<div class="formgrid"><label>Judul buku yang diminta<input id="buku-judul" placeholder="Judul persis sampul"></label>'+
 '<label>Penerbit<input id="buku-penerbit"></label><label>ISBN bila tahu<input id="buku-isbn"></label>'+
 '<label>Kelas dan kurikulum<input id="buku-kelas" placeholder="Kelas X, Kurikulum Merdeka"></label></div></section>';
@@ -1642,7 +1677,7 @@ if(p.statusDb==="nonaktif")return "<section class='panel warn'><h3>Item digabung
 "<p>"+esc(p.alasan||"Item ini tidak dijual terpisah.")+"</p>"+
 '<button type="button" class="btn primary" data-detail="OKD-025">Lihat Produk Pengganti OKD-025</button></section>';
 if(p.kat==="jasa-cetak")return "<section class='panel'><h3>Jasa cetak custom, bukan stok</h3>"+
-"<p>Harga acuan "+rupiah(p.harga)+"/"+esc(p.satuan)+". Harga final dari penawaran sesudah spesifikasi jelas. "+
+"<p>Harga acuan "+rupiah(p.harga)+"/"+esc(p.satuan)+". Harga yang disepakati dari penawaran sesudah spesifikasi jelas. "+
 "Desain dikirim sekolah ke platform di luar etalase statis; etalase mencatat pilihan spesifikasinya.</p>"+
 '<div class="formgrid"><label>Ukuran jadi<input id="cetak-ukuran" placeholder="1 x 4 meter"></label>'+
 '<label>Bahan<input id="cetak-bahan" placeholder="Flexi, art carton, HVS"></label>'+
@@ -1652,7 +1687,7 @@ if(p.kat==="jasa-cetak")return "<section class='panel'><h3>Jasa cetak custom, bu
 if(p.mode==="penawaran")return "<section class='panel warn'><h3>Minta penawaran dulu</h3>"+
 "<p>Item ini belum bisa dibeli langsung. Masukkan ke keranjang sebagai permintaan penawaran pada "+
 "harga tampil "+rupiah(p.hargaTampil)+"/"+esc(p.satuan)+
-"; harga, stok, dan ongkir final dinyatakan platform pada penawaran berversi sebelum sepakat.</p></section>";
+"; harga, stok, dan ongkir yang disepakati dinyatakan platform pada penawaran berversi sebelum sepakat.</p></section>";
 return "";}
 function bukaDetail(sku){const p=produkBySku[sku];if(!p)return;
 S.terakhirDilihat=[sku,...S.terakhirDilihat.filter(s=>s!==sku)].slice(0,12);simpan();
@@ -1809,7 +1844,7 @@ const faq=[["Cara belanja","Cari produk, masukkan keranjang, checkout pengajuan 
 ["Cara menawar","Sesudah pengajuan, ajukan total termasuk ongkir dan nyatakan ongkirnya. Tiap tawaran menjadi versi baru, versi lama tidak bisa diterima, pembuat versi tidak bisa menerima versinya sendiri. Perubahan sesudah sepakat membuka persetujuan ulang penyetuju."],
 ["Pengiriman","Platform mengonfirmasi stok dan reservasi, lalu mengirim dengan surat jalan SJ. Di etalase statis tahap ini panel simulasi berlabel, bukan pengiriman nyata."],
 ["Pemeriksaan, komplain, dan retur","Periksa per komponen: jumlah pesan, kirim, terima, status sesuai, kurang, rusak, tidak sesuai, atau belum diterima, catatan, dan foto bila bermasalah. Item bermasalah menjadi pengecualian BAST, komplain, atau retur dan pengiriman pengganti."],
-["BAST dan bayar","BAST hanya menilai barang lulus. Proforma sebelum BAST bukan tagihan final. Invoice final INV terbit sesudah BAST, jatuh tempo 14 hari, bayar sebagian atau penuh tercatat dengan bukti, kuitansi KWT sesudah lunas. Rekening dikonfirmasi platform, etalase tidak menampilkan nomor rekening, VA, atau QRIS."],
+["BAST dan bayar","BAST hanya menilai barang lulus. Proforma sebelum BAST bukan tagihan pembayaran. Invoice INV terbit sesudah BAST, jatuh tempo 14 hari, bayar sebagian atau penuh tercatat dengan bukti, kuitansi KWT sesudah lunas. Rekening dikonfirmasi platform, etalase tidak menampilkan nomor rekening, VA, atau QRIS."],
 ["Untuk guru","Paket kelas dan ATK dipecah komponen supaya pemeriksaan dan BAST per item jelas. Tambahan di luar isi paket dipesan sebagai baris terpisah."],
 ["Untuk TU","Nomor pesanan, PO, SJ, BAPERIKSA, BAST, PROFORMA, INV, dan KWT saling merujuk dari satu snapshot. Bundel arsip bisa dicetak semua atau diunduh."],
 ["Untuk bendahara","Harga termasuk pajak dengan rincian DPP, DPP nilai lain, dan PPN. Diskon paket dan negosiasi turunan konsisten. Nilai invoice memakai nilai BAST, bukan nilai pesanan awal bila ada pengecualian. Invoice bukan faktur pajak."],
@@ -1834,7 +1869,7 @@ DATA.kreditFoto.map(r=>"<tr><td class='mono'>"+esc(r.sku)+"</td><td>"+esc(r.nama
 "<p><strong>Simulasi lokal berlabel:</strong> konfirmasi stok, pengiriman, verifikasi pembayaran, "+
 "panel platform, laporan dari pesanan lokal.</p>"+
 "<p><strong>Butuh server atau platform nyata:</strong> pengiriman pengajuan ke operator, stok dan "+
-"harga final, rekening dan rekonsiliasi dana, faktur pajak, akun bersama antarperangkat, "+
+"harga yang disepakati, rekening dan rekonsiliasi dana, faktur pajak, akun bersama antarperangkat, "+
 "notifikasi, dan integrasi SIPLah resmi, Dapodik, atau ARKAS.</p></section>";}
 function renderPanel(){const el=$("#view-panel");
 const antrean=S.pesanan.filter(o=>!["SELESAI","BATAL"].includes(o.status));
@@ -1846,7 +1881,7 @@ const funnel=[["Keranjang lokal",S.keranjang.length],["Pengajuan lokal",S.pesana
 ["Sepakat",S.pesanan.filter(o=>o.approvedVersion).length],
 ["Dikirim simulasi",S.pesanan.filter(o=>o.shipment).length],
 ["BAST",S.pesanan.filter(o=>o.bast).length],
-["Invoice final",S.pesanan.filter(o=>o.invoice).length],
+["Invoice",S.pesanan.filter(o=>o.invoice).length],
 ["Lunas lokal",S.pesanan.filter(o=>["LUNAS","SELESAI"].includes(o.status)).length]];
 el.innerHTML='<span class="cap-sim">SIMULASI PLATFORM LOKAL</span><h2>Panel Platform Simulasi</h2>'+
 "<p class='muted'>Antrean, katalog, keuangan, dan laporan dihitung dari pesanan lokal peramban ini. "+
@@ -1859,7 +1894,7 @@ el.innerHTML='<span class="cap-sim">SIMULASI PLATFORM LOKAL</span><h2>Panel Plat
 '<a class="btn primary" href="#katalog">Lihat Katalog</a></div>')+"</section>"+
 '<section class="panel"><h3>Keuangan dan laporan penjualan nilai BAST</h3><div class="rincian">'+
 "<p><span>Nilai BAST lokal</span><strong>"+rupiah(nilaiBast)+"</strong></p>"+
-"<p><span>Total invoice final lokal</span><strong>"+rupiah(tagihan)+"</strong></p>"+
+"<p><span>Total invoice lokal</span><strong>"+rupiah(tagihan)+"</strong></p>"+
 "<p><span>Terbayar terverifikasi simulasi</span><strong>"+rupiah(terbayar)+"</strong></p>"+
 "<p><span>Sisa tagihan lokal</span><strong>"+rupiah(Math.max(0,tagihan-terbayar))+"</strong></p></div>"+
 "<h4>Funnel lokal</h4>"+funnel.map(([n,v])=>"<p>"+esc(n)+": <strong>"+v+"</strong></p>").join("")+
@@ -1867,7 +1902,7 @@ el.innerHTML='<span class="cap-sim">SIMULASI PLATFORM LOKAL</span><h2>Panel Plat
 '<section class="panel"><h3>Penawaran dan pengiriman</h3>'+
 (S.pesanan.some(o=>o.offers.length)?S.pesanan.flatMap(o=>o.offers.map(v=>"<p><span class='mono'>"+
 esc(o.code)+"</span> v"+v.version+" dari "+esc(v.actor)+": total "+rupiah(v.total)+", ongkir "+
-(v.shippingDeclared?rupiah(v.shipping):"ditetapkan pada penawaran final")+", "+esc(v.status)+"</p>")).join("")
+(v.shippingDeclared?rupiah(v.shipping):"ditetapkan pada penawaran yang disepakati")+", "+esc(v.status)+"</p>")).join("")
 :"<p class='muted'>Belum ada penawaran lokal.</p>")+
 (S.pesanan.some(o=>o.shipment)?S.pesanan.filter(o=>o.shipment).map(o=>"<p>Surat jalan "+
 "<span class='mono'>SJ/"+esc(o.code)+"</span> via "+esc(o.shipment.courier)+", "+
@@ -1878,7 +1913,7 @@ tanggalId(o.shipment.at)+"</p>").join(""):"<p class='muted'>Belum ada pengiriman
 DATA.produk.filter(p=>p.mode==="keranjang").length+"</strong>, minta penawaran <strong>"+
 DATA.produk.filter(p=>p.mode==="penawaran").length+"</strong>, informasi <strong>"+
 DATA.produk.filter(p=>p.mode==="informasi").length+"</strong>. Stok menipis atau habis: <strong>"+
-menipis.length+"</strong>. Stok final dikonfirmasi platform.</p>"+
+menipis.length+"</strong>. Stok yang disepakati dikonfirmasi platform.</p>"+
 (menipis.length?menipis.map(p=>"<p>"+esc(p.nama)+" ("+esc(p.sku)+"): tersedia etalase "+
 p.avail+" "+esc(p.satuan)+" "+stokHtml(p)+"</p>").join(""):"")+
 '<div class="tablewrap"><table><thead><tr><th>SKU</th><th>Produk</th><th class="num">Harga</th>'+
@@ -1945,7 +1980,7 @@ b.id="ekspor-penawaran";b.innerHTML=ikon("unduh","sm")+" Ekspor Penawaran CSV";
 b.onclick=()=>unduhCsv("penawaran-"+o.code+".csv",
 [["nomor pesanan","versi","dari","tanggal","subtotal","diskon turunan","ongkir","total","status","catatan"],
 ...o.offers.map(v=>[o.code,v.version,v.actor,v.created,v.subtotal,v.discount,
-v.shippingDeclared?v.shipping:"ditetapkan pada penawaran final",v.total,v.status,v.note])]);
+v.shippingDeclared?v.shipping:"ditetapkan pada penawaran yang disepakati",v.total,v.status,v.note])]);
 $("#penawaran")?.appendChild(b);}
 
 

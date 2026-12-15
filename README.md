@@ -2,7 +2,7 @@
 
 Hasil `buat-etalase.py` per 2026-12-15: 93 item katalog
 (88 item RKAS + 5 paket), satu berkas
-`index.html` 1,456,111 byte. CSS sama dengan `static/style.css` aplikasi,
+`index.html` 1,458,322 byte. CSS sama dengan `static/style.css` aplikasi,
 sprite ikon sama dengan `templates.py`, foto WebP 420px disimpan sekali per
 produk. Katalog, komponen paket, pajak (PPN dari DPP nilai lain sesuai
 konfigurasi aplikasi), identitas platform, dan kredit foto dibaca dari
@@ -17,7 +17,7 @@ impor daftar kebutuhan RKAS CSV, checkout 3 langkah, pengajuan bernomor
 `OKD-YYYYMMDD-XXXXXX`, penawaran berversi, surat pesanan `PO/<kode>`,
 panel simulasi platform, surat jalan `SJ/<kode>`, pemeriksaan per item,
 komplain dan retur, BAST `BAST/<kode>` dari barang lulus, proforma
-`PROFORMA/<kode>` bukan tagihan final, invoice final `INV/<kode>` hanya
+`PROFORMA/<kode>` bukan tagihan pembayaran, invoice `INV/<kode>` hanya
 sesudah BAST, pembayaran sebagian atau penuh tercatat lokal dengan bukti,
 kuitansi `KWT/<kode>` sesudah lunas lokal, bundel arsip cetak dan unduh,
 Pesanan Saya, pesan ulang, ulasan pesanan selesai, akun lokal sekolah,
@@ -70,8 +70,8 @@ antrean, keuangan, laporan nilai BAST, stok menipis, dan funnel dari
 pesanan lokal.
 
 Butuh server atau platform nyata: pengiriman pengajuan ke operator, stok
-dan harga final, rekening dan rekonsiliasi dana nyata, faktur pajak, akun
-bersama antarperangkat, notifikasi, wilayah dan ongkir final, identitas
+dan harga yang disepakati, rekening dan rekonsiliasi dana nyata, faktur pajak, akun
+bersama antarperangkat, notifikasi, wilayah dan ongkir yang disepakati, identitas
 badan usaha dan PKP terverifikasi, integrasi SIPLah resmi, Dapodik, ARKAS,
 serta impor XLSX langsung (simpan sebagai CSV untuk etalase statis).
 
