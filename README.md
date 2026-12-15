@@ -2,7 +2,7 @@
 
 Hasil `buat-etalase.py` per 2026-12-15: 93 item katalog
 (88 item RKAS + 5 paket), satu berkas
-`index.html` 1,459,354 byte. CSS sama dengan `static/style.css` aplikasi,
+`index.html` 1,466,486 byte. CSS sama dengan `static/style.css` aplikasi,
 sprite ikon sama dengan `templates.py`, foto WebP 420px disimpan sekali per
 produk. Katalog, komponen paket, pajak (PPN dari DPP nilai lain sesuai
 konfigurasi aplikasi), identitas platform, dan kredit foto dibaca dari
