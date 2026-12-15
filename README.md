@@ -1,8 +1,10 @@
-# Etalase Satu Berkas Okedeh App
+# Etalase Satu Berkas Okedeh App — Siap SIPLAH
+
+Nama utama tetap Okedeh App. Siap SIPLAH adalah nama tambahan atau deskriptor kesiapan tahapan belanja, bukan klaim resmi: Okedeh App bukan SIPLah, bukan mitra resmi Kemendikdasmen, dan belum terdaftar sebagai penyedia di PPMSE SIPLah mana pun.
 
 Hasil `buat-etalase.py` per 2026-12-15: 93 item katalog
 (88 item RKAS + 5 paket), satu berkas
-`index.html` 1,466,486 byte. CSS sama dengan `static/style.css` aplikasi,
+`index.html` 1,466,882 byte. CSS sama dengan `static/style.css` aplikasi,
 sprite ikon sama dengan `templates.py`, foto WebP 420px disimpan sekali per
 produk. Katalog, komponen paket, pajak (PPN dari DPP nilai lain sesuai
 konfigurasi aplikasi), identitas platform, dan kredit foto dibaca dari
