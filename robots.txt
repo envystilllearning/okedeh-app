@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://envystilllearning.github.io/okedeh-app/sitemap.xml

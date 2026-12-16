@@ -8,7 +8,7 @@ mana pun. Transaksi jalur SIPLah resmi diselesaikan sekolah di mitra
 PPMSE resmi.
 
 Hasil `buat-etalase.py` per 2026-12-15: katalog publik 93 item
-(88 item RKAS + 5 paket) dalam satu berkas `index.html` 1,374,085 byte.
+(88 item RKAS + 5 paket) dalam satu berkas `index.html` 1,375,757 byte.
 CSS sama dengan `static/style.css` aplikasi dan sprite ikon sama dengan
 `templates.py`. Foto WebP disimpan sekali per produk.
 
